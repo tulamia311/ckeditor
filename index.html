@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKEditor 5 - CDN Integration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CKEditor 5 - Rich Text Editor</h1>
+        
+        <!-- CKEditor Container -->
+        <div id="editor">
+            <h2>Willkommen bei CKEditor!</h2>
+            <p>Dies ist ein <strong>Rich Text Editor</strong> mit vielen Funktionen:</p>
+            <ul>
+                <li>Textformatierung (fett, kursiv, unterstrichen)</li>
+                <li>Überschriften und Listen</li>
+                <li>Links und Bilder</li>
+                <li>Tabellen</li>
+                <li>Und vieles mehr...</li>
+            </ul>
+            <p>Beginnen Sie mit dem Schreiben! 🚀</p>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="buttons">
+            <button onclick="getEditorData()">HTML-Code anzeigen</button>
+            <button onclick="clearEditor()">Editor leeren</button>
+            <button onclick="setEditorData()">Beispieltext laden</button>
+        </div>
+        
+        <!-- Output Area -->
+        <div id="output">
+            <h3>HTML-Code:</h3>
+            <pre id="htmlOutput"></pre>
+        </div>
+    </div>
+
+    <!-- CKEditor 5 CDN -->
+    <script src="https://cdn.ckeditor.com/ckeditor5/41.1.0/classic/ckeditor.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
